@@ -1,0 +1,34 @@
+book_id,handle,title,author_id,author_key,vendor,price,first_publish_year,edition_count,url
+1,the-horse-and-his-boy,The Horse and His Boy,1,OL31574A,Open Library,50.00,1954,169,https://openlibrary.org/works/OL71058W
+2,black-beauty,Black Beauty,2,OL25123A,Open Library,50.00,1877,107,https://openlibrary.org/works/OL15854658W
+3,the-valley-of-horses,The Valley of Horses,3,OL402869A,Open Library,50.00,1899,88,https://openlibrary.org/works/OL2746368W
+4,black-beauty,Black Beauty,2,OL25123A,Open Library,50.00,1877,85,https://openlibrary.org/works/OL40252W
+5,dorothy-and-the-wizard-in-oz,Dorothy and the Wizard in Oz,4,OL23431A,Open Library,50.00,1908,622,https://openlibrary.org/works/OL18412W
+6,war-horse,War Horse,5,OL3477047A,Open Library,50.00,1982,54,https://openlibrary.org/works/OL42740W
+7,the-magicians-nephew,The Magician's Nephew,1,OL31574A,Open Library,50.00,1955,163,https://openlibrary.org/works/OL71042W
+8,the-jungle-book,The Jungle Book,6,OL24461A,Open Library,50.00,1893,538,https://openlibrary.org/works/OL19870W
+9,william-wheeler-hubbell-authorized-to-apply-for-patents,"[William Wheeler Hubbell, authorized to apply for patents.]",7,OL2319898A,Open Library,50.00,1858,241,https://openlibrary.org/works/OL7574091W
+10,the-marvelous-land-of-oz,The Marvelous Land of Oz,4,OL23431A,Open Library,50.00,1904,724,https://openlibrary.org/works/OL18396W
+11,the-red-pony,The Red Pony,8,OL25788A,Open Library,50.00,1933,108,https://openlibrary.org/works/OL23197W
+12,hard-times,Hard Times,9,OL24638A,Open Library,50.00,1854,1029,https://openlibrary.org/works/OL8193387W
+13,the-complete-sherlock-holmes-4-novels-56-stories,"The Complete Sherlock Holmes [4 novels, 56 stories]",10,OL161167A,Open Library,50.00,1900,118,https://openlibrary.org/works/OL262554W
+14,coloring-book,Coloring Book,11,OL11147769A,Open Library,50.00,2019,2735,https://openlibrary.org/works/OL30432218W
+15,pippi-långstrump,Pippi Långstrump,12,OL24950A,Open Library,50.00,1945,116,https://openlibrary.org/works/OL14872925W
+16,james-and-the-giant-peach,James and the Giant Peach,13,OL34184A,Open Library,50.00,1961,150,https://openlibrary.org/works/OL45809W
+17,when-the-sleeper-awakes,When the Sleeper Awakes,14,OL13066A,Open Library,50.00,1899,197,https://openlibrary.org/works/OL52151W
+18,memoirs-of-sherlock-holmes-11-stories,Memoirs of Sherlock Holmes [11 stories],10,OL161167A,Open Library,50.00,1893,530,https://openlibrary.org/works/OL262463W
+19,daisy-miller,Daisy Miller,15,OL21001A,Open Library,50.00,1877,244,https://openlibrary.org/works/OL276328W
+20,доктор-живаго,Доктор Живаго,16,OL41878A,Open Library,50.00,1957,176,https://openlibrary.org/works/OL258301W
+21,equine-ophthalmology,Equine ophthalmology,17,OL6928331A,Open Library,21.00,2011,9,https://openlibrary.org/works/OL15883487W
+22,equine-science,Equine science,18,OL393812A,Open Library,19.00,2004,5,https://openlibrary.org/works/OL2694406W
+23,equine-massage,Equine massage,19,OL238982A,Open Library,19.00,1997,5,https://openlibrary.org/works/OL1986299W
+24,equine-genomics,Equine genomics,20,OL4121486A,Open Library,16.00,2013,4,https://openlibrary.org/works/OL17597919W
+25,equine-mri,Equine Mri,21,OL7347890A,Open Library,17.00,2010,5,https://openlibrary.org/works/OL17558427W
+26,equine-anaesthesia,Equine anaesthesia,22,OL4938204A,Open Library,16.00,2005,2,https://openlibrary.org/works/OL11671120W
+27,equine-surgery,Equine surgery,23,OL2979703A,Open Library,16.00,2005,2,https://openlibrary.org/works/OL19807498W
+28,equine-injury-and-therapy,Equine injury and therapy,24,OL584727A,Open Library,21.00,1987,5,https://openlibrary.org/works/OL3499977W
+29,atlas-of-equine-ultrasonography,Atlas of equine ultrasonography,25,OL8242054A,Open Library,20.00,2014,8,https://openlibrary.org/works/OL20319512W
+30,manual-of-equine-lameness,Manual of equine lameness,26,OL7039341A,Open Library,22.00,2011,10,https://openlibrary.org/works/OL16461500W
+31,equine-locomotion,Equine locomotion,27,OL7052182A,Open Library,17.00,2000,3,https://openlibrary.org/works/OL19125924W
+32,equine-dermatology,Equine dermatology,28,OL1070317A,Open Library,16.00,2003,2,https://openlibrary.org/works/OL16926763W
+33,equine-podiatry,Equine podiatry,29,OL2796357A,Open Library,14.00,2007,2,https://openlibrary.org/works/OL16930511W
